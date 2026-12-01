@@ -1,10 +1,11 @@
 # AI Use Log
-- Tool/model & version: Gemini 3.5 Flash integrated within Google Colab. Additionally, ChatGPT's GPT-6 Free edition. 
+- Tool/model & version: ChatGPT's GPT-6 Free edition was the primary AI tool used, Gemini 3.5 Flash integrated within Google Colab was occasionally used to directly address runtime errors in Google Colab. 
   
-- What I asked for: Assistance in setting up a machine learning model for the final bioinformatics project that aligns with the project guidelines and criteria. 
+- What I asked for: Assistance in setting up a machine learning model for the final bioinformatics project that aligns with the project guidelines and criteria. Additional assistance in properly addressing questions regarding the machine learning approach to the bioinformatics project.  
   
 - Snippet of prompt(s):
 - "Could you help me find a single-cell prostate cancer dataset, at least one for training and some that can be withheld as a test dataset? Provide a link to these."
+- "Could you provide the description of the preprocessing steps I am taking and provide the first code cells I should run in a Colab Notebook to begin my project? Note I want all code to be runnable using Google Colab's free run limits."
 
 - Snippet of output(s):
 1. How to find the CELLxGENE Prostate Datasets
@@ -23,6 +24,10 @@ Scroll to the bottom of the page to the "Supplementary file" section to download
 Search for "Broad Single Cell Portal" in your browser.
 In their main portal search bar, type "Prostate Cancer".
 Look for the study named "Single-cell RNA-seq of human prostate cancer microenvironment". You can download the metadata and expression files directly from their portal after a free sign-in.
+
+1. Preprocessing methodology for your project
+For this assignment, I recommend a relatively lightweight workflow using GSM4203181's raw UMI count matrix, rather than downloading FASTQ files or reproducing the original study's full preprocessing pipeline.
+Your project will investigate whether gene-expression patterns can distinguish cells with relatively high versus low ERG expression in prostate cancer. The analysis will focus on putative epithelial cells and use patient identity to prevent cells from the same patient appearing in both training and test sets.
   
 - What I changed before committing: Phrasing, some variable names, spaces in code. Added certain comments to improve understanding of how AI-generated code works and what certain lines do.
   
