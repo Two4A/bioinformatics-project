@@ -8,6 +8,7 @@
 - "Could you provide the description of the preprocessing steps I am taking and provide the first code cells I should run in a Colab Notebook to begin my project? Note I want all code to be runnable using Google Colab's free run limits."
 
 - Snippet of output(s):
+
 How to find the CELLxGENE Prostate Datasets
 Go to your web browser and search for "CZ CELLxGENE Discover".
 Once on the homepage, click on the "Datasets" or "Collections" tab.
