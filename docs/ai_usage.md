@@ -9,28 +9,28 @@
 
 - Snippet of output(s):
 
-How to find the CELLxGENE Prostate Datasets
-Go to your web browser and search for "CZ CELLxGENE Discover".
-Once on the homepage, click on the "Datasets" or "Collections" tab.
-In the search bar on their site, type "Prostate Cancer".
-You will find the major study titled "Single-cell map of diverse immune phenotypes in the metastatic prostate cancer microenvironment" (by the Tucci et al. group or similar) and the "Healthy and hyperplastic human prostate" atlas. You can download these directly as .h5ad files, which Scanpy reads perfectly!
-
-How to find the GEO Datasets (NCBI)
-Search on Google for "NCBI GEO".
-In the GEO database search bar, type the accession number "GSE141445" or "GSE176031".
-This will take you directly to the study pages:
-GSE141445 is the Single-cell RNA sequencing of human prostate cancer study.
-GSE176031 is the Single-cell RNA-seq of primary prostate cancer and matched normal tissues study.
-Scroll to the bottom of the page to the "Supplementary file" section to download the count matrices (often named GSE141445_family.tar.gz or similar matrix files).
-
-How to find the Broad Single Cell Portal Dataset
-Search for "Broad Single Cell Portal" in your browser.
-In their main portal search bar, type "Prostate Cancer".
-Look for the study named "Single-cell RNA-seq of human prostate cancer microenvironment". You can download the metadata and expression files directly from their portal after a free sign-in.
-
-Preprocessing methodology for your project
-For this assignment, I recommend a relatively lightweight workflow using GSM4203181's raw UMI count matrix, rather than downloading FASTQ files or reproducing the original study's full preprocessing pipeline.
-Your project will investigate whether gene-expression patterns can distinguish cells with relatively high versus low ERG expression in prostate cancer. The analysis will focus on putative epithelial cells and use patient identity to prevent cells from the same patient appearing in both training and test sets.
+> How to find the CELLxGENE Prostate Datasets
+> Go to your web browser and search for "CZ CELLxGENE Discover".
+> Once on the homepage, click on the "Datasets" or "Collections" tab.
+> In the search bar on their site, type "Prostate Cancer".
+> You will find the major study titled "Single-cell map of diverse immune phenotypes in the metastatic prostate cancer microenvironment" (by the Tucci et al. group or similar) and the "Healthy and hyperplastic human prostate" atlas. You can download these directly as .h5ad files, which Scanpy reads perfectly!
+> 
+> How to find the GEO Datasets (NCBI)
+> Search on Google for "NCBI GEO".
+> In the GEO database search bar, type the accession number "GSE141445" or "GSE176031".
+> This will take you directly to the study pages:
+> GSE141445 is the Single-cell RNA sequencing of human prostate cancer study.
+> GSE176031 is the Single-cell RNA-seq of primary prostate cancer and matched normal tissues study.
+> Scroll to the bottom of the page to the "Supplementary file" section to download the count matrices (often named GSE141445_family.tar.gz or similar matrix files).
+> 
+> How to find the Broad Single Cell Portal Dataset
+> Search for "Broad Single Cell Portal" in your browser.
+> In their main portal search bar, type "Prostate Cancer".
+> Look for the study named "Single-cell RNA-seq of human prostate cancer microenvironment". You can download the metadata and expression files directly from their portal after a free sign-in.
+> 
+> Preprocessing methodology for your project
+> For this assignment, I recommend a relatively lightweight workflow using GSM4203181's raw UMI count matrix, rather than downloading FASTQ files or reproducing the original study's full preprocessing pipeline.
+> Your project will investigate whether gene-expression patterns can distinguish cells with relatively high versus low ERG expression in prostate cancer. The analysis will focus on putative epithelial cells and use patient identity to prevent cells from the same patient appearing in both training and test sets.
   
 - What I changed before committing: Phrasing, some variable names, spaces in code. Added certain comments to improve understanding of how AI-generated code works and what certain lines do.
   
