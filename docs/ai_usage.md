@@ -1,5 +1,5 @@
 # AI Use Log
-- Tool/model & version: ChatGPT's GPT-6 Free edition was the primary AI tool used, Gemini 3.5 Flash integrated within Google Colab was occasionally used to directly address runtime errors in Google Colab. 
+- Tool/model & version: ChatGPT's GPT-6 Free edition was the primary AI tool used. Gemini 3.5 Flash integrated within Google Colab was occasionally used to directly address runtime errors in the Google Colab notebook. 
   
 - What I asked for: Assistance in setting up a machine learning model for the final bioinformatics project that aligns with the project guidelines and criteria. Additional assistance in properly addressing questions regarding the machine learning approach to the bioinformatics project.  
   
