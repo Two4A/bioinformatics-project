@@ -2,8 +2,11 @@
 Bioinformatics Final class project repository. 
 
 Name: Daniel Earwood
+
 ID: 1001910309
+
 Class: BIOL-5340-001
+
 Instructor: Dr. Jeffery Demuth
 
 ai_usage.md file located at ``docs/ai_usage.md``
