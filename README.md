@@ -1,6 +1,6 @@
 # bioinformatics-project
 Bioinformatics Final class project repository. 
-
+---
 Name: Daniel Earwood
 
 ID: 1001910309
